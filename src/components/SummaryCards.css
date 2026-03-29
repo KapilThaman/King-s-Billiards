@@ -1,0 +1,101 @@
+.summary-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  gap: 1.25rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+}
+
+.summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--rounded-md);
+  color: white;
+}
+
+.summary-info h3 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.summary-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: -0.5px;
+}
+
+.summary-card.running .summary-icon {
+  background: linear-gradient(135deg, var(--status-running), #166534);
+  box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
+}
+.summary-card.running:hover {
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.15);
+  border-color: rgba(34, 197, 94, 0.3);
+}
+
+.summary-card.paused .summary-icon {
+  background: linear-gradient(135deg, var(--status-paused), #92400e);
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+}
+.summary-card.paused:hover {
+  box-shadow: 0 8px 25px rgba(245, 158, 11, 0.15);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.summary-card.completed .summary-icon {
+  background: linear-gradient(135deg, var(--status-completed), #1e3a8a);
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+.summary-card.completed:hover {
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.summary-card.revenue .summary-icon {
+  background: linear-gradient(135deg, var(--snooker-gold), #b45309);
+  box-shadow: 0 4px 15px rgba(251, 191, 36, 0.3);
+}
+.summary-card.revenue:hover {
+  box-shadow: 0 8px 25px rgba(251, 191, 36, 0.15);
+  border-color: rgba(251, 191, 36, 0.3);
+}
+
+@media (max-width: 768px) {
+  .summary-cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  .summary-card {
+    padding: 1rem;
+    gap: 0.75rem;
+  }
+  .summary-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .summary-value {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary-cards-container {
+    grid-template-columns: 1fr;
+  }
+}

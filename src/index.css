@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-dark: #0b0d12;
+  --bg-panel: #161b22;
+  --bg-glass: rgba(22, 27, 34, 0.6);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  
+  /* Snooker motif */
+  --snooker-primary: #10b981;
+  --snooker-glow: rgba(16, 185, 129, 0.2);
+  --snooker-gold: #fbbf24;
+
+  /* Pool motif */
+  --pool-primary: #0ea5e9;
+  --pool-glow: rgba(14, 165, 233, 0.2);
+
+  /* Status Colors */
+  --status-available: #64748b;
+  --status-running: #22c55e;
+  --status-paused: #f59e0b;
+  --status-completed: #3b82f6;
+
+  --rounded-lg: 1rem;
+  --rounded-md: 0.75rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--rounded-lg);
+}
+
+.glowing-text {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Transitions */
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+/* Utilities */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
